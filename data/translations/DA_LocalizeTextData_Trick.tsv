@@ -1,0 +1,72 @@
+SYS_00TRK_PV_00	Ngurangan mabok ku pahat és
+SYS_00TRK_PV_01	Ngurangan tingkat mabok ku 3
+SYS_00TRK_00_01	Lv. 1
+SYS_00TRK_00_02	Lv. 2
+SYS_00TRK_00_03	Lv. 3
+SYS_00TRK_00_04	Lv. MAX
+SYS_00TRK_01_00	Pariksa
+SYS_00TRK_01_01	Hurungkeun seuneu pikeun mariksa eusi hiji gelas.
+SYS_00TRK_01_02	Hurungkeun seuneu pikeun mariksa eusi hiji gelas.\nKamungkinan 30% pikeun mariksa hiji gelas acak deui.
+SYS_00TRK_01_03	Hurungkeun seuneu pikeun mariksa eusi hiji gelas.\nKamungkinan 60% pikeun mariksa hiji gelas acak deui.
+SYS_00TRK_01_04	Hurungkeun seuneu pikeun mariksa eusi hiji gelas.\nKamungkinan 90% pikeun mariksa hiji gelas acak deui.
+SYS_00TRK_02_00	Tegukan Ganda
+SYS_00TRK_02_01	Pilih dua gelas pikeun diinum.\nMaké kartu ieu bakal langsung ngamimitian fase milih gelas.
+SYS_00TRK_02_02	Pilih dua gelas pikeun diinum. Aya kamungkinan 10% panambahan tingkat mabok tina duanana jadi satengah.\nMaké kartu ieu bakal langsung ngamimitian fase milih gelas.
+SYS_00TRK_02_03	Pilih dua gelas pikeun diinum. Aya kamungkinan 25% panambahan tingkat mabok tina duanana jadi satengah.\nMaké kartu ieu bakal langsung ngamimitian fase milih gelas.
+SYS_00TRK_02_04	Pilih dua gelas pikeun diinum. Aya kamungkinan 50% panambahan tingkat mabok tina duanana jadi satengah.\nMaké kartu ieu bakal langsung ngamimitian fase milih gelas.
+SYS_00TRK_03_00	Tiiskeun Diri
+SYS_00TRK_03_01	Paké pahat és pikeun niiskeun diri.\nTingkat mabok turun 8. Mabok Maks. turun 3.
+SYS_00TRK_03_02	Paké pahat és pikeun niiskeun diri.\nTingkat mabok turun 8. Mabok Maks. turun 2.
+SYS_00TRK_03_03	Paké pahat és pikeun niiskeun diri.\nTingkat mabok turun 8. Mabok Maks. turun 1.
+SYS_00TRK_03_04	Paké pahat és pikeun niiskeun diri.\nTingkat mabok turun 10. Mabok Maks. turun 1.
+SYS_00TRK_04_00	Berkah Iblis
+SYS_00TRK_04_01	Neneda ka iblis.\nABV hiji gelas pilihan anjeun jadi dua kali lipet.
+SYS_00TRK_04_02	Neneda ka iblis.\nABV hiji gelas pilihan anjeun jadi tilu kali lipet.
+SYS_00TRK_04_03	Neneda ka iblis.\nABV hiji gelas pilihan anjeun jadi opat kali lipet.
+SYS_00TRK_04_04	Neneda ka iblis.\nABV hiji gelas pilihan anjeun jadi lima kali lipet.
+SYS_00TRK_05_00	Lonceng Kabingungan
+SYS_00TRK_05_01	Femme bingung tuluy nginum 2 gelas. Kamungkinan gagalna 50%.\nMaké kartu ieu bakal langsung ngamimitian fase milih gelas.
+SYS_00TRK_05_02	Femme bingung tuluy nginum 2 gelas. Kamungkinan gagalna 30%.\nMaké kartu ieu bakal langsung ngamimitian fase milih gelas.
+SYS_00TRK_05_03	Femme bingung tuluy nginum 2 gelas. Kamungkinan gagalna 10%.\nMaké kartu ieu bakal langsung ngamimitian fase milih gelas.
+SYS_00TRK_05_04	Femme bingung tuluy nginum 2 gelas. Salawasna hasil.\nMaké kartu ieu bakal langsung ngamimitian fase milih gelas.
+SYS_00TRK_06_00	Témbus
+SYS_00TRK_06_01	Peupeuskeun hiji gelas. Anjeun moal bisa milih gelas deui.\nMaké kartu ieu bakal langsung ngamimitian fase milih gelas.
+SYS_00TRK_06_02	Peupeuskeun hiji gelas. Anjeun moal bisa milih gelas deui. Kamungkinan 50% meunang 1 Pariksa dina fase narik kartu.\nMaké kartu ieu bakal langsung ngamimitian fase milih gelas.
+SYS_00TRK_06_03	Peupeuskeun hiji gelas. Anjeun moal bisa milih gelas deui. Meunang 1 Pariksa dina fase narik kartu.\nMaké kartu ieu bakal langsung ngamimitian fase milih gelas.
+SYS_00TRK_06_04	Peupeuskeun hiji gelas. Anjeun moal bisa milih gelas deui. Meunang 2 Pariksa dina fase narik kartu.\nMaké kartu ieu bakal langsung ngamimitian fase milih gelas.
+SYS_00TRK_07_00	Doping
+SYS_00TRK_07_01	Tarik hiji kartu "Ati Iblis Lv. 1" pikeun unggal gelas nu geus diinum.\nUnggal kartu "Ati Iblis Lv. 1" ngurangan panambahan tingkat mabok ku 1.
+SYS_00TRK_07_02	Tarik hiji kartu "Ati Iblis Lv. 2" pikeun unggal gelas nu geus diinum.\nUnggal kartu "Ati Iblis Lv. 2" ngurangan panambahan tingkat mabok ku 2.
+SYS_00TRK_07_03	Tarik hiji kartu "Ati Iblis Lv. 3" pikeun unggal gelas nu geus diinum.\nUnggal kartu "Ati Iblis Lv. 3" ngurangan panambahan tingkat mabok ku 3.
+SYS_00TRK_07_04	Tarik hiji kartu "Ati Iblis Lv. MAX" pikeun unggal gelas nu geus diinum.\nUnggal kartu "Ati Iblis Lv. MAX" ngurangan panambahan tingkat mabok ku 4.
+SYS_00TRK_08_00	Sawarga atawa Naraka
+SYS_00TRK_08_01	Alungkeun koin pikeun ngarobah hiji gelas jadi Cai atawa Hellspirytus.
+SYS_00TRK_08_02	Alungkeun koin pikeun ngarobah hiji gelas jadi Cai atawa Hellspirytus.\nKoin muter dina laju 50%.
+SYS_00TRK_08_03	Alungkeun koin pikeun ngarobah hiji gelas jadi Cai atawa Hellspirytus.\nKoin muter dina laju 25%.
+SYS_00TRK_08_04	Alungkeun koin pikeun ngarobah hiji gelas jadi Cai atawa Hellspirytus.\nKoin muter dina laju 10%.
+SYS_00TRK_09_00	Ciuman Utah
+SYS_00TRK_09_01	Mindahkeun panambahan tingkat mabok giliran ieu ka Femme Soule, tuluy langsung asup kana fase milih gelas; sanggeus narik kartu salajengna, leungeun anjeun bakal kosong.
+SYS_00TRK_09_02	Mindahkeun panambahan tingkat mabok giliran ieu ka Femme Soule, tuluy langsung asup kana fase milih gelas; sanggeus narik kartu salajengna, leungeun anjeun ngan bakal boga 1 Pariksa.
+SYS_00TRK_09_03	Mindahkeun panambahan tingkat mabok giliran ieu ka Femme Soule, tuluy langsung asup kana fase milih gelas; sanggeus narik kartu salajengna, leungeun anjeun ngan bakal boga 2 Pariksa.
+SYS_00TRK_09_04	Mindahkeun panambahan tingkat mabok giliran ieu ka Femme Soule, tuluy langsung asup kana fase milih gelas; sanggeus narik kartu salajengna, leungeun anjeun ngan bakal boga 3 Pariksa.
+SYS_00TRK_10_00	Tegukan Reset
+SYS_00TRK_10_01	Kartu Muslihat Mabok dina leungeun anjeun bakal robah jadi kartu acak tina kumpulan kartu ayeuna.
+SYS_00TRK_10_02	Kartu Muslihat Mabok dina leungeun anjeun bakal robah jadi kartu acak tina kumpulan kartu ayeuna.\nAya kamungkinan 25% sakaligus meunang hiji Pariksa.
+SYS_00TRK_10_03	Kartu Muslihat Mabok dina leungeun anjeun bakal robah jadi kartu acak tina kumpulan kartu ayeuna.\nAya kamungkinan 50% sakaligus meunang hiji Pariksa.
+SYS_00TRK_10_04	Kartu Muslihat Mabok dina leungeun anjeun bakal robah jadi kartu acak tina kumpulan kartu ayeuna.\nSakalian meunang hiji Pariksa.
+SYS_00TRK_101_00_01	Ati Iblis Lv. 1
+SYS_00TRK_101_00_02	Ati Iblis Lv. 2
+SYS_00TRK_101_00_03	Ati Iblis Lv. 3
+SYS_00TRK_101_00_04	Ati Iblis Lv. MAX
+SYS_00TRK_101_01	Waktu anjeun nginum sagelas, panambahan tingkat mabok dikurangan ku 1.\nKartu ieu leungit sanggeus dua giliran.
+SYS_00TRK_101_02	Waktu anjeun nginum sagelas, panambahan tingkat mabok dikurangan ku 2.\nKartu ieu leungit sanggeus dua giliran.
+SYS_00TRK_101_03	Waktu anjeun nginum sagelas, panambahan tingkat mabok dikurangan ku 3.\nKartu ieu leungit sanggeus dua giliran.
+SYS_00TRK_101_04	Waktu anjeun nginum sagelas, panambahan tingkat mabok dikurangan ku 4.\nKartu ieu leungit sanggeus dua giliran.
+SYS_00TRK_201_00_01	Mabok Beurat Lv. 1
+SYS_00TRK_201_00_02	Mabok Beurat Lv. 2
+SYS_00TRK_201_00_03	Mabok Beurat Lv. 3
+SYS_00TRK_201_00_04	Mabok Beurat Lv. MAX
+SYS_00TRK_201_01	Waktu anjeun nginum sagelas, panambahan tingkat mabok nambahan 1.\nKartu ieu leungit sanggeus dua giliran.
+SYS_00TRK_201_02	Waktu anjeun nginum sagelas, panambahan tingkat mabok nambahan 2.\nKartu ieu leungit sanggeus dua giliran.
+SYS_00TRK_201_03	Waktu anjeun nginum sagelas, panambahan tingkat mabok nambahan 3.\nKartu ieu leungit sanggeus dua giliran.
+SYS_00TRK_201_04	Waktu anjeun nginum sagelas, panambahan tingkat mabok nambahan 4.\nKartu ieu leungit sanggeus dua giliran.

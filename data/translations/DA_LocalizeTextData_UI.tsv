@@ -1,0 +1,169 @@
+SYS_05BTN_ING_000	Robah
+SYS_05BTN_ING_001	Konci Pilihan
+SYS_05BTN_ING_030	Pilih Gelas
+SYS_05BTN_ING_010	Bonus Tantangan
+SYS_05BTN_ING_011	Skor Dasar
+SYS_05BTN_ING_012	Bonus Jenis
+SYS_05BTN_ING_013	Khas Bar
+SYS_05BTN_ING_020	Muslihat Mabok
+SYS_05BTN_ING_021	Sarat Mabok
+SYS_05BTN_ING_022	Teu Bisa Dipaké
+SYS_05BTN_ING_040	Robah Aturan
+SYS_05BTN_ING_050	Robah
+SYS_05BTN_ING_051	Tarima
+SYS_05BTN_ING_060	Muslihat Femme
+SYS_05BTN_ING_070	Bonus Overkill
+SYS_05BTN_ING_080	Kartu di Leungeun Kaleuwihan
+SYS_05BTN_ING_081	Piceun
+SYS_05BTN_ING_090	Tingali Status
+SYS_05BTN_ING_091	Tingali Kartu
+SYS_05BTN_SET_000	SETÉLAN
+SYS_05BTN_SET_010	Setélan Umum
+SYS_05BTN_SET_011	Setélan Sora
+SYS_05BTN_SET_012	Setélan Basa
+SYS_05BTN_SET_020	Robah setélan umum.
+SYS_05BTN_SET_021	Robah setélan sora.
+SYS_05BTN_SET_022	Robah setélan basa.
+SYS_05BTN_SET_030	Mutu Grafis
+SYS_05BTN_SET_031	Setélan Tampilan
+SYS_05BTN_SET_032	Resolusi
+SYS_05BTN_SET_033	Frame Rate
+SYS_05BTN_SET_034	Laju Téks
+SYS_05BTN_SET_035	Sensitipitas Kaméra
+SYS_05BTN_SET_036	Balikkeun Kaméra
+SYS_05BTN_SET_037	Hurung
+SYS_05BTN_SET_038	Pareum
+SYS_05BTN_SET_040	Volume Utama
+SYS_05BTN_SET_041	Musik
+SYS_05BTN_SET_042	Éfék Sora
+SYS_05BTN_SET_043	Sora Karakter
+SYS_05BTN_SET_050	Baku
+SYS_05BTN_SET_051	Pastikeun
+SYS_05BTN_SET_052	Balik
+SYS_05BTN_SET_060	Larapkeun setélan?
+SYS_05BTN_MNU_060	OK
+SYS_05BTN_SET_061	ENYA
+SYS_05BTN_SET_062	HENTEU
+SYS_05BTN_TTL_000	Kaulinan Anyar
+SYS_05BTN_TTL_010	Teruskeun
+SYS_05BTN_TTL_005	99 Duel di Naraka
+SYS_05BTN_TTL_020	Setélan
+SYS_05BTN_TTL_030	Tutup Kaulinan
+SYS_05BTN_TTL_040	Discord
+SYS_05BTN_TTL_050	X (Twitter)
+SYS_05BTN_TTL_060	Laporkeun Bug
+SYS_05BTN_TTL_061	KREDIT
+SYS_05BTN_TTL_062	Barang Dagangan
+SYS_05BTN_TTL_063	Pituduh Streaming
+SYS_05BTN_TTL_070	Pupus Data Simpenan
+SYS_05BTN_TTL_071	Pupus data simpenan?
+SYS_05BTN_TTL_080	Ganti data simpenan?\n(TINGKAT jeung koin bakal kabawa.)
+SYS_05BTN_TTL_081	Ganti data simpenan?
+SYS_05BTN_TTL_090	Tutup kaulinan?
+SYS_05BTN_MNU_000	MENU
+SYS_05BTN_MNU_010	Muslihat Mabok
+SYS_05BTN_MNU_011	Setélan
+SYS_05BTN_MNU_012	Layar Judul
+SYS_05BTN_MNU_013	Tutup Kaulinan
+SYS_05BTN_MNU_014	Balik
+SYS_05BTN_MNU_015	TINGKAT
+SYS_05BTN_MNU_020	Mabok Maks.
+SYS_05BTN_MNU_021	Nyawa (jumlah lilin)
+SYS_05BTN_MNU_022	Kartu Mimiti di Leungeun
+SYS_05BTN_MNU_023	Wates Kartu di Leungeun
+SYS_05BTN_MNU_024	Jiwa
+SYS_05BTN_MNU_030	ANYAR
+SYS_05BTN_MNU_040	Balik ka Layar Judul?\nBabak ayeuna moal disimpen.
+SYS_05BTN_MNU_041	Tutup kaulinan?\nBabak ayeuna moal disimpen.
+SYS_05BTN_MNU_050	???
+SYS_05BTN_MNU_051	Sarat Mabok: {0}
+SYS_05BTN_CHO_000	Tantang Femme
+SYS_05BTN_CHO_010	Terus Ngajalajah
+SYS_05BTN_CHO_020	Sakali Nginum, Sakali Ngobrol
+SYS_05BTN_DRK_SOUL_000	Teureuy
+SYS_05BTN_DRK_SOUL_010	Ulah diteureuy
+SYS_05BTN_INT_000	Pariksa
+SYS_05BTN_INT_010	Balik ka Bar
+SYS_05BTN_MOV_000	Pindah
+SYS_05BTN_END_000	Layar Judul
+SYS_05BTN_END_010	Coba Deui
+SYS_05BTN_END_020	Teruskeun
+SYS_05BTN_TURN_000	Tingkat {0}
+SYS_05BTN_TURN_010	Babak {0}
+SYS_05BTN_TURN_020	GILIRAN
+SYS_05BTN_BOARD_000	FEMME
+SYS_05BTN_BOARD_010	ANJEUN
+SYS_05BTN_EVT_000	Liwatan
+SYS_BAR_TIPS	Catetan
+SYS_BATTLE_GRASSCHOSEN	Pilih
+SYS_BAR_FEMME	Ngobrol
+SYS_BAR_NOFEMME	Femme ka mana?
+SYS_BAR_DOOR	Kakonci. Ayeuna geus teu bisa kaluar deui.
+SYS_BAR_TOILET_DOOR	Panto ka toilet. Ayeuna can bisa dibuka.
+SYS_BAR_SEARCHSTART	Karasa aya jiwa-jiwa nu diutahkeun ku Femme.
+SYS_BAR_FAMROOM_DOOR	Kakonci.
+SYS_BAR_FAMROOM_STOOL	Femme keur reureuh di kamar tukang.
+SYS_BAR_FAMROOM_DOCUMENTS	Aya dokumén ngeunaan mangsa katukang Femme.
+SYS_BAR_FAMROOM_DOCUMENTS_READ	Baca
+SYS_BAR_FAMROOM_DOCUMENTS_CANCEL	Bolaykeun
+SYS_ATTENTION_010	Pamundut ti Bar Naraka
+SYS_ATTENTION_020	Dina ieu kaulinan aya gambaran alkohol jeung nginum.\n\nArak Naraka mah inum sapuasna.\nTapi ari alkohol bener mah, turut kana hukum, inum sacukupna, ulah rusuh, jeung ulah ngaleuwihan kamampuh anjeun.\n\nDina duel ngalawan iblis, jiwa mah meunang ditaruhkeun mun kapaksa, tapi nyawa mah ulah pisan.\n\nTah, sulang keur Naraka.
+SYS_BAR_DISCOVERYUSAGI	Di urut kelenci tadi aya catetan.
+SYS_05BTN_LNG_000	English
+SYS_05BTN_LNG_010	日本語
+SYS_05BTN_LNG_020	简体中文
+SYS_05BTN_LNG_030	繁體中文
+SYS_05BTN_LNG_040	한국어
+SYS_05BTN_LNG_050	Русский
+SYS_05BTN_LNG_060	Français
+SYS_05BTN_LNG_070	Deutsch
+SYS_05BTN_LNG_080	Español (España)
+SYS_05BTN_LNG_090	Español (Latinoamérica)
+SYS_05BTN_LNG_100	Italiano
+SYS_05BTN_LNG_110	Português (Brasil)
+SYS_05BTN_LNG_120	Polski
+SYS_05BTN_LNG_130	Türkçe
+SYS_05BTN_LNG_140	ไทย
+SYS_05BTN_SET_070	Papan Ketik
+SYS_05BTN_SET_071	QWERTY
+SYS_05BTN_SET_072	COLEMAK
+SYS_05BTN_SET_073	DVORAK
+SYS_05BTN_SET_074	AZERTY
+SYS_05BTN_SET_075	HANDAP
+SYS_05BTN_SET_076	SEDENG
+SYS_05BTN_SET_077	LUHUR
+SYS_05BTN_SET_078	MODE JANDÉLA
+SYS_05BTN_SET_079	LAYAR PINUH
+SYS_05BTN_SET_080	TANPA SISI
+SYS_05BTN_SET_081	30FPS
+SYS_05BTN_SET_082	60FPS
+SYS_05BTN_SET_083	V-Sync
+SYS_05BTN_SET_084	Laun
+SYS_05BTN_SET_085	Normal
+SYS_05BTN_SET_086	Gancang
+SYS_05BTN_SET_087	MAKS.
+SYS_AUTOSAVE_000	Panyimpenan Otomatis Réngsé
+SYS_SELECT_DIFFICULTY	Tingkat Kasulitan
+SYS_SELECT_DIFFICULTY_01_TITLE	[Straight]
+SYS_SELECT_DIFFICULTY_01_TEXT	Kasulitan nu basajan.\nDisarankeun keur manusa nu hayang ngarasakeun arak Naraka bari nyalsé.
+SYS_SELECT_DIFFICULTY_02_TITLE	[Strong]
+SYS_SELECT_DIFFICULTY_02_TEXT	Kasulitan nu leuwih beurat.\nDisarankeun keur manusa nu hayang utah-utahan ku arak Naraka.
+SYS_DIALOGUE_99inHELL_TITLE	99 Duel di Naraka
+SYS_DIALOGUE_99inHELL_TEXT	Adu tanding jeung Femme Soule salila 99 babak, tuluy kosongkeun cangkir Naraka nepi ka tetes pamungkas!\nUnggal meunang bakal mawa anjeun ka babak salajengna. Bayar tip ku koin pikeun ngaluncat ka babak nu leuwih jauh.\n\n● +5 babak: 400 koin\n● +10 babak: 800 koin
+SYS_DIALOGUE_99inHELL_CHOICE01	Tantang Babak Salajengna
+SYS_DIALOGUE_99inHELL_CHOICE02	Tantang 5 Babak ka Hareup (400 koin)
+SYS_DIALOGUE_99inHELL_CHOICE03	Tantang 10 Babak ka Hareup (800 koin)
+SYS_DIALOGUE_FEMMEART_01_TITLE	Iblis Arak
+SYS_DIALOGUE_FEMMEART_01_TEXT	Lukisan tilu panél nu ngagambarkeun Femme Soule.\nIeu panél kahiji.\nSanggeus nyaho panél kahiji, panél kadua bakal mucunghul di tempat nu katutupan és.\n\nMun geus nyaho kabéhanana, anjeun bakal dipa█han ku Femme Soule.
+SYS_DIALOGUE_FEMMEART_02_TITLE	Karuksakan
+SYS_DIALOGUE_FEMMEART_02_TEXT	Lukisan tilu panél nu ngagambarkeun Femme Soule.\nIeu panél kadua.\nSanggeus nyaho panél kadua, panél katilu bakal mucunghul di gigireun nu ngajaga.\n\nMun geus nyaho kabéhanana, anjeun bakal dipa█han ku Femme Soule.
+SYS_DIALOGUE_FEMMEART_03_TITLE	Déwi Kasuburan
+SYS_DIALOGUE_FEMMEART_03_TEXT	Lukisan tilu panél nu ngagambarkeun Femme Soule.\nIeu panél pamungkas.\n█████, déwi kasuburan nu dipuja dina jaman baheula, ahirna jadi iblis Femme Soule.\n\nDarling.\nRusiah mojang geus kanyahoan ku manéh, jadi ulah protés mun manéh dipa█han ku urang, nya?
+SYS_05BTN_CHO_99	Robah Suasana
+SYS_05BTN_CHO_99_LEVEL1	Suasana Leuleuy
+SYS_05BTN_CHO_99_LEVEL2	Suasana Naraka
+SYS_05BTN_CHO_99_LEVEL3	Suasana Khidmat
+SYS_05BTN_CHO_99_LEVEL4	Suasana Ngagila
+SYS_05BTN_CHO_99_LEVEL5	Suasana Nangtang
+SYS_CONTINUE_EVE_SKIP	Liwatan adegan carita\nnepi ka duel kahiji?
+SYS_CONTINUE_EVE_SKIP_NORMAL	Liwatan adegan carita?

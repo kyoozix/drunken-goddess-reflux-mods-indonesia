@@ -1,0 +1,38 @@
+SYS_01RUL_PV_00	Aya nu matak resep
+SYS_01RUL_PV_01	Nambahkeun Spiritum (ABV Tingkat 9) kana ménu
+SYS_01RUL_01_00	Dobel
+SYS_01RUL_01_01	Koin nu kahontal jeung nu dibalanjakeun jadi dua kali lipet. ABV unggal inuman jadi dua kali lipet.\nKamajuan pikeun micu Muslihat Femme ogé jadi dua kali lipet.
+SYS_01RUL_02_00	Tripel
+SYS_01RUL_02_01	Koin nu kahontal jeung nu dibalanjakeun jadi tilu kali lipet. ABV unggal inuman jadi tilu kali lipet.\nMuslihat Femme bakal dipicu dina giliran salajengna.
+SYS_01RUL_03_00	Cai Panutup
+SYS_01RUL_03_01	"Cai" bakal diasupkeun kana pilihan botol.\nABV dasarna -3.
+SYS_01RUL_04_00	Hellspirytus
+SYS_01RUL_04_01	"Hellspirytus" bakal diasupkeun kana pilihan botol.\nABV dasarna 9.
+SYS_01RUL_05_00	Inferno Seven
+SYS_01RUL_05_01	Kamungkinan inuman Khas Bar muncul jadi dua kali lipet.
+SYS_01RUL_06_00	Astaquila
+SYS_01RUL_06_01	Tingkat mabok Femme jadi satengahna, sarta "Astaquila" bakal diasupkeun kana pilihan botol.\nABV dasarna sarua jeung tingkat mabok Femme (anu ayeuna geus satengah).
+SYS_01RUL_07_00	Trik Kacau
+SYS_01RUL_07_01	Unggal kartu Muslihat Mabok dina leungeun anjeun bakal robah jadi kartu acak.\n("Ati Iblis" jeung "Mabok Beurat" teu kaasup.)
+SYS_01RUL_08_00	Maot Ngadadak
+SYS_01RUL_08_01	Pilihan botol diwatesan ngan pikeun inuman nu ABV-na 5 atawa leuwih.
+SYS_01RUL_09_00	Halimun Pikiran
+SYS_01RUL_09_01	Sarat tingkat mabok pikeun kartu Muslihat Mabok naék 20.
+SYS_01RUL_11_00	Armageddon
+SYS_01RUL_11_01	Pilihan botol diwatesan ngan kana "Cai" jeung "Hellspirytus."\nABV standar duanana -3 jeung 9.
+SYS_01RUL_12_00	Wates
+SYS_01RUL_12_01	Dina giliran ieu anjeun ngan bisa maké hiji rupa kartu Muslihat Mabok anu dipilih sacara acak.
+SYS_01RUL_13_00	Titah Iblis
+SYS_01RUL_13_01	Tingkat mabok Femme turun sajumlah angka ABV inuman nu diinumna.
+SYS_01RUL_14_00	Pesenan Ahir
+SYS_01RUL_14_01	Femme ngan bisa éléh ku Overkill (ngaleuwihan tingkat mabok maksimum ku +10).\nMun lain Overkill, tingkat mabok nu ngaleuwihan wates maksimum bakal disetél deui jadi wates maksimum -6.
+SYS_01RUL_15_00	Lieur Urut Mabok
+SYS_01RUL_15_01	Hiji kartu acak dina leungeun anjeun bakal robah jadi "Mabok Beurat."\n"Mabok Beurat" ningkatkeun panambahan tingkat mabok.
+SYS_01RUL_16_00	Acak Buta
+SYS_01RUL_16_01	Kartu Muslihat Mabok nu bisa dipaké bakal diwalik nyanghareup ka handap tuluy diacak.
+SYS_01RUL_17_00	Berkah Femme
+SYS_01RUL_17_01	Lamun anjeun teu nginum alkohol nu leuwih kuat tibatan inuman Femme, wates maksimum mabok anjeun turun 10.
+SYS_01RUL_18_00	Larangan
+SYS_01RUL_18_01	Ngan dina giliran ieu, sababaraha kartu acak dina leungeun anjeun moal bisa dipaké.
+SYS_01RUL_19_00	Pajeg Muslihat
+SYS_01RUL_19_01	Kartu Muslihat Mabok merlukeun koin pikeun dipaké.
