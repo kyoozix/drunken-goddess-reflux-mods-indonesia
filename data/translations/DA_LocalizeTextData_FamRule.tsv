@@ -1,0 +1,38 @@
+SYS_01RUL_PV_00	Ada yang Seru
+SYS_01RUL_PV_01	Menambahkan Spiritum (ABV Level 9) ke menu
+SYS_01RUL_01_00	Ganda
+SYS_01RUL_01_01	Koin yang didapat dan dikeluarkan menjadi dua kali lipat. ABV semua minuman menjadi dua kali lipat.\nProgres untuk memicu Muslihat Femme juga menjadi dua kali lipat.
+SYS_01RUL_02_00	Tripel
+SYS_01RUL_02_01	Koin yang didapat dan dikeluarkan menjadi tiga kali lipat. ABV semua minuman menjadi tiga kali lipat.\nMuslihat Femme akan terpicu pada giliran berikutnya.
+SYS_01RUL_03_00	Air Pembilas
+SYS_01RUL_03_01	"Air" akan ditambahkan ke pilihan botol.\nABV bawaannya -3.
+SYS_01RUL_04_00	Hellspirytus
+SYS_01RUL_04_01	"Hellspirytus" akan ditambahkan ke pilihan botol.\nABV bawaannya 9.
+SYS_01RUL_05_00	Inferno Seven
+SYS_01RUL_05_01	Minuman Spesial Bar dua kali lebih mungkin muncul.
+SYS_01RUL_06_00	Astaquila
+SYS_01RUL_06_01	Mabuk Femme dibagi dua, dan "Astaquila" akan ditambahkan ke pilihan botol.\nABV bawaannya sama dengan mabuk Femme (yang kini sudah dibagi dua).
+SYS_01RUL_07_00	Trik Chaos
+SYS_01RUL_07_01	Setiap kartu Muslihat Mabuk di tanganmu berubah menjadi kartu acak.\n("Hati Iblis" dan "Mabuk Parah" tidak termasuk.)
+SYS_01RUL_08_00	Mati Mendadak
+SYS_01RUL_08_01	Pilihan botol dibatasi hanya yang ABV-nya 5 atau lebih.
+SYS_01RUL_09_00	Otak Berkabut
+SYS_01RUL_09_01	Syarat mabuk untuk kartu Muslihat Mabuk naik 20.
+SYS_01RUL_11_00	Armageddon
+SYS_01RUL_11_01	Pilihan botol dibatasi hanya "Air" dan "Hellspirytus."\nABV bawaan keduanya adalah -3 dan 9.
+SYS_01RUL_12_00	Batas
+SYS_01RUL_12_01	Giliran ini kamu hanya bisa memakai satu jenis kartu Muslihat Mabuk yang dipilih secara acak.
+SYS_01RUL_13_00	Dekret Iblis
+SYS_01RUL_13_01	Mabuk Femme berkurang sebesar angka ABV minuman yang ia teguk.
+SYS_01RUL_14_00	Last Call
+SYS_01RUL_14_01	Femme hanya bisa dikalahkan dengan Overkill (melampaui Mabuk Maks. sebesar +10).\nJika bukan Overkill, melampaui Mabuk Maks. justru akan mengatur ulang Mabuk-nya menjadi Mabuk Maks. -6.
+SYS_01RUL_15_00	Hangover
+SYS_01RUL_15_01	Satu kartu acak di tanganmu akan berubah menjadi "Mabuk Parah."\n"Mabuk Parah" meningkatkan tambahan mabuk.
+SYS_01RUL_16_00	Kocok Buta
+SYS_01RUL_16_01	Kartu Muslihat Mabuk yang bisa kamu pakai dibalik menghadap bawah lalu dikocok.
+SYS_01RUL_17_00	Berkat Femme
+SYS_01RUL_17_01	Kecuali kamu meminum alkohol yang lebih kuat daripada milik Femme, Mabuk Maks.-mu berkurang 10.
+SYS_01RUL_18_00	Pelarangan
+SYS_01RUL_18_01	Hanya untuk giliran ini, kartu acak di tanganmu tidak bisa dipakai.
+SYS_01RUL_19_00	Pajak Trik
+SYS_01RUL_19_01	Kartu Muslihat Mabuk memerlukan koin untuk dipakai.

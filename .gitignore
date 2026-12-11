@@ -1,0 +1,11 @@
+# Hasil otomatis
+build/
+__pycache__/
+*.pyc
+data/work/
+data/translations_review.csv
+# Konfigurasi internal game: jangan pernah dibagikan
+DefaultGame.ini
+*_Config_P.pak
+*_SupportedLanguages.ini
+scriptobjects.bin

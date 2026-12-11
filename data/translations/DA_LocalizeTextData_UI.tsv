@@ -1,0 +1,169 @@
+SYS_05BTN_ING_000	Ganti
+SYS_05BTN_ING_001	Kunci Pilihan
+SYS_05BTN_ING_030	Pilih Gelas
+SYS_05BTN_ING_010	Bonus Tantangan
+SYS_05BTN_ING_011	Skor Dasar
+SYS_05BTN_ING_012	Bonus Jenis
+SYS_05BTN_ING_013	Spesial Bar
+SYS_05BTN_ING_020	Muslihat Mabuk
+SYS_05BTN_ING_021	Syarat Mabuk
+SYS_05BTN_ING_022	Tidak Tersedia
+SYS_05BTN_ING_040	Ganti Aturan
+SYS_05BTN_ING_050	Ganti
+SYS_05BTN_ING_051	Terima
+SYS_05BTN_ING_060	Muslihat Femme
+SYS_05BTN_ING_070	Bonus Overkill
+SYS_05BTN_ING_080	Kartu di Tangan Terlalu Banyak
+SYS_05BTN_ING_081	Buang
+SYS_05BTN_ING_090	Lihat Status
+SYS_05BTN_ING_091	Lihat Kartu
+SYS_05BTN_SET_000	PENGATURAN
+SYS_05BTN_SET_010	Pengaturan Umum
+SYS_05BTN_SET_011	Pengaturan Suara
+SYS_05BTN_SET_012	Pengaturan Bahasa
+SYS_05BTN_SET_020	Ubah pengaturan umum.
+SYS_05BTN_SET_021	Ubah pengaturan suara.
+SYS_05BTN_SET_022	Ubah pengaturan bahasa.
+SYS_05BTN_SET_030	Kualitas Grafis
+SYS_05BTN_SET_031	Pengaturan Tampilan
+SYS_05BTN_SET_032	Resolusi
+SYS_05BTN_SET_033	Frame Rate
+SYS_05BTN_SET_034	Kecepatan Teks
+SYS_05BTN_SET_035	Sensitivitas Kamera
+SYS_05BTN_SET_036	Balik Kamera
+SYS_05BTN_SET_037	Nyala
+SYS_05BTN_SET_038	Mati
+SYS_05BTN_SET_040	Volume Utama
+SYS_05BTN_SET_041	Musik
+SYS_05BTN_SET_042	Efek Suara
+SYS_05BTN_SET_043	Suara Karakter
+SYS_05BTN_SET_050	Bawaan
+SYS_05BTN_SET_051	Konfirmasi
+SYS_05BTN_SET_052	Kembali
+SYS_05BTN_SET_060	Terapkan pengaturan?
+SYS_05BTN_MNU_060	OK
+SYS_05BTN_SET_061	YA
+SYS_05BTN_SET_062	TIDAK
+SYS_05BTN_TTL_000	Game Baru
+SYS_05BTN_TTL_010	Lanjutkan
+SYS_05BTN_TTL_005	99 Duel di Neraka
+SYS_05BTN_TTL_020	Pengaturan
+SYS_05BTN_TTL_030	Keluar dari Game
+SYS_05BTN_TTL_040	Discord
+SYS_05BTN_TTL_050	X (Twitter)
+SYS_05BTN_TTL_060	Laporkan Bug
+SYS_05BTN_TTL_061	KREDIT
+SYS_05BTN_TTL_062	Merchandise
+SYS_05BTN_TTL_063	panduan streaming
+SYS_05BTN_TTL_070	Hapus Data Save
+SYS_05BTN_TTL_071	Hapus data save?
+SYS_05BTN_TTL_080	Timpa data save?\n(LEVEL dan koin tetap terbawa.)
+SYS_05BTN_TTL_081	Timpa data save?
+SYS_05BTN_TTL_090	Keluar dari game?
+SYS_05BTN_MNU_000	MENU
+SYS_05BTN_MNU_010	Muslihat Mabuk
+SYS_05BTN_MNU_011	Pengaturan
+SYS_05BTN_MNU_012	Layar Judul
+SYS_05BTN_MNU_013	Keluar dari Game
+SYS_05BTN_MNU_014	Kembali
+SYS_05BTN_MNU_015	LEVEL
+SYS_05BTN_MNU_020	Mabuk Maks.
+SYS_05BTN_MNU_021	Nyawa (jumlah lilin)
+SYS_05BTN_MNU_022	Kartu Awal di Tangan
+SYS_05BTN_MNU_023	Maks. Kartu di Tangan
+SYS_05BTN_MNU_024	Jiwa
+SYS_05BTN_MNU_030	BARU
+SYS_05BTN_MNU_040	Kembali ke layar judul?\nRonde saat ini tidak akan disimpan.
+SYS_05BTN_MNU_041	Keluar dari game?\nRonde saat ini tidak akan disimpan.
+SYS_05BTN_MNU_050	???
+SYS_05BTN_MNU_051	Syarat Mabuk: {0}
+SYS_05BTN_CHO_000	Tantang Femme
+SYS_05BTN_CHO_010	Lanjut Menjelajah
+SYS_05BTN_CHO_020	Satu Gelas, Satu Obrolan
+SYS_05BTN_DRK_SOUL_000	Telan
+SYS_05BTN_DRK_SOUL_010	Jangan telan
+SYS_05BTN_INT_000	Periksa
+SYS_05BTN_INT_010	Kembali ke Bar
+SYS_05BTN_MOV_000	Bergerak
+SYS_05BTN_END_000	Layar Judul
+SYS_05BTN_END_010	Coba Lagi
+SYS_05BTN_END_020	Lanjutkan
+SYS_05BTN_TURN_000	Level {0}
+SYS_05BTN_TURN_010	Ronde {0}
+SYS_05BTN_TURN_020	GILIRAN
+SYS_05BTN_BOARD_000	FEMME
+SYS_05BTN_BOARD_010	KAMU
+SYS_05BTN_EVT_000	Lewati
+SYS_BAR_TIPS	Catatan
+SYS_BATTLE_GRASSCHOSEN	Pilih
+SYS_BAR_FEMME	Bicara
+SYS_BAR_NOFEMME	Femme ke mana?
+SYS_BAR_DOOR	Terkunci. Sudah tidak bisa kabur lagi.
+SYS_BAR_TOILET_DOOR	Pintu toilet. Sekarang belum bisa dibuka.
+SYS_BAR_SEARCHSTART	Kamu merasakan kehadiran jiwa-jiwa yang dimuntahkan Femme.
+SYS_BAR_FAMROOM_DOOR	Terkunci.
+SYS_BAR_FAMROOM_STOOL	Femme sedang beristirahat di ruang belakang.
+SYS_BAR_FAMROOM_DOCUMENTS	Ada dokumen tentang masa lalu Femme.
+SYS_BAR_FAMROOM_DOCUMENTS_READ	Baca
+SYS_BAR_FAMROOM_DOCUMENTS_CANCEL	Batal
+SYS_ATTENTION_010	Permintaan dari Bar Neraka
+SYS_ATTENTION_020	Game ini menampilkan adegan alkohol dan minum-minum.\n\nUntuk minuman keras Neraka, minumlah sebanyak yang kamu mau.\nTapi untuk alkohol sungguhan, patuhi hukum yang berlaku dan minumlah secukupnya, sesuai kecepatan dan batas kemampuanmu sendiri.\n\nDalam duelmu melawan iblis, silakan pertaruhkan jiwamu kalau terpaksa, tapi jangan pernah nyawamu.\n\nDan sekarang, bersulang untuk Neraka.
+SYS_BAR_DISCOVERYUSAGI	Kamu menemukan semacam catatan di tempat kelinci tadi.
+SYS_05BTN_LNG_000	English
+SYS_05BTN_LNG_010	日本語
+SYS_05BTN_LNG_020	简体中文
+SYS_05BTN_LNG_030	繁體中文
+SYS_05BTN_LNG_040	한국어
+SYS_05BTN_LNG_050	Русский
+SYS_05BTN_LNG_060	Français
+SYS_05BTN_LNG_070	Deutsch
+SYS_05BTN_LNG_080	Español (España)
+SYS_05BTN_LNG_090	Español (Latinoamérica)
+SYS_05BTN_LNG_100	Italiano
+SYS_05BTN_LNG_110	Português (Brasil)
+SYS_05BTN_LNG_120	Polski
+SYS_05BTN_LNG_130	Türkçe
+SYS_05BTN_LNG_140	ไทย
+SYS_05BTN_SET_070	Keyboard
+SYS_05BTN_SET_071	QWERTY
+SYS_05BTN_SET_072	COLEMAK
+SYS_05BTN_SET_073	DVORAK
+SYS_05BTN_SET_074	AZERTY
+SYS_05BTN_SET_075	RENDAH
+SYS_05BTN_SET_076	SEDANG
+SYS_05BTN_SET_077	TINGGI
+SYS_05BTN_SET_078	JENDELA
+SYS_05BTN_SET_079	LAYAR PENUH
+SYS_05BTN_SET_080	TANPA BINGKAI
+SYS_05BTN_SET_081	30FPS
+SYS_05BTN_SET_082	60FPS
+SYS_05BTN_SET_083	V-Sync
+SYS_05BTN_SET_084	Lambat
+SYS_05BTN_SET_085	Normal
+SYS_05BTN_SET_086	Cepat
+SYS_05BTN_SET_087	MAX
+SYS_AUTOSAVE_000	Tersimpan Otomatis
+SYS_SELECT_DIFFICULTY	Tingkat Kesulitan
+SYS_SELECT_DIFFICULTY_01_TITLE	[Straight]
+SYS_SELECT_DIFFICULTY_01_TEXT	Tingkat kesulitan standar.\nCocok untuk manusia yang ingin menikmati minuman keras Neraka dengan santai.
+SYS_SELECT_DIFFICULTY_02_TITLE	[Strong]
+SYS_SELECT_DIFFICULTY_02_TEXT	Kesulitan dengan dosis lebih kuat.\nCocok untuk manusia yang ingin muntah sampai isi perutnya keluar gara-gara minuman keras Neraka.
+SYS_DIALOGUE_99inHELL_TITLE	99 Duel di Neraka
+SYS_DIALOGUE_99inHELL_TEXT	Lawan Femme Soule selama 99 ronde dan habiskan cawan Neraka sampai tetes terakhir!\nSetiap kemenangan membawamu ke ronde berikutnya. Bayar tip koin untuk melompat ke ronde yang lebih jauh.\n\n● +5 ronde: 400 koin\n● +10 ronde: 800 koin
+SYS_DIALOGUE_99inHELL_CHOICE01	Tantang Ronde Berikutnya
+SYS_DIALOGUE_99inHELL_CHOICE02	Tantang 5 Ronde ke Depan (400 koin)
+SYS_DIALOGUE_99inHELL_CHOICE03	Tantang 10 Ronde ke Depan (800 koin)
+SYS_DIALOGUE_FEMMEART_01_TITLE	Iblis Minuman Keras
+SYS_DIALOGUE_FEMMEART_01_TEXT	Triptik yang menggambarkan Femme Soule.\nIni panel pertama.\nSetelah kamu tahu yang pertama, yang kedua akan muncul di tempat yang membeku.\n\nKetahui ketiganya, dan kamu akan dib█nuh oleh Femme Soule.
+SYS_DIALOGUE_FEMMEART_02_TITLE	Pembusukan
+SYS_DIALOGUE_FEMMEART_02_TEXT	Triptik yang menggambarkan Femme Soule.\nIni panel kedua.\nSetelah kamu tahu yang kedua, yang ketiga akan muncul di samping sang penjaga.\n\nKetahui ketiganya, dan kamu akan dib█nuh oleh Femme Soule.
+SYS_DIALOGUE_FEMMEART_03_TITLE	Dewi Kesuburan
+SYS_DIALOGUE_FEMMEART_03_TEXT	Triptik yang menggambarkan Femme Soule.\nIni panel terakhir.\nSeorang dewi kesuburan yang dipuja di zaman kuno, █████, kelak menjadi iblis Femme Soule.\n\nDarling.\nKamu sudah tahu rahasia seorang gadis, jadi jangan protes kalau aku memb█nuhmu, kan?
+SYS_05BTN_CHO_99	Ganti Suasana
+SYS_05BTN_CHO_99_LEVEL1	Suasana Santai
+SYS_05BTN_CHO_99_LEVEL2	Suasana Neraka
+SYS_05BTN_CHO_99_LEVEL3	Suasana Khidmat
+SYS_05BTN_CHO_99_LEVEL4	Suasana Liar
+SYS_05BTN_CHO_99_LEVEL5	Suasana Menantang
+SYS_CONTINUE_EVE_SKIP	Lewati adegan event\nsampai duel pertama?
+SYS_CONTINUE_EVE_SKIP_NORMAL	Lewati adegan event?

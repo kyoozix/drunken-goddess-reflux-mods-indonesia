@@ -1,0 +1,10 @@
+* text=auto
+*.bat text eol=crlf
+*.tsv text eol=lf
+*.py text eol=lf
+*.exe binary
+*.pak binary
+*.ucas binary
+*.utoc binary
+*.uasset binary
+*.uexp binary
